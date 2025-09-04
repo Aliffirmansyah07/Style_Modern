@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style_Modern - Toko Sepatu & Sandal Terpercaya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2>Style_Modern</h2>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Produk</a>
+                <a href="#about" class="nav-link">Tentang Kami</a>
+                <a href="#contact" class="nav-link">Hubungi Kami</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Koleksi Sepatu & Sandal Terbaik</h1>
+                    <p>Temukan gaya dan kenyamanan terbaik untuk setiap langkah Anda</p>
+                    <button class="btn-primary" onclick="scrollToSection('products')">
+                        Lihat Produk
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern Shoes Collection">
+                </div>
+            </div>
+            
+            <div class="featured-products">
+                <h2>Produk Unggulan</h2>
+                <div class="products-grid featured" id="featured-products">
+                    <!-- Featured products will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section">
+            <div class="container">
+                <h2>Katalog Produk</h2>
+                
+                <div class="filters-search">
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">Semua</button>
+                        <button class="filter-btn" data-filter="sandal">Sandal</button>
+                        <button class="filter-btn" data-filter="sepatu">Sepatu</button>
+                    </div>
+                    
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Cari produk...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be populated by JavaScript -->
+                </div>
+                
+                <div id="no-products" class="no-products" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <p>Produk tidak ditemukan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Tentang Style_Modern</h2>
+                        <div class="about-grid">
+                            <div class="about-card">
+                                <h3>Visi</h3>
+                                <p>Menjadi toko online terpercaya yang menyediakan koleksi sepatu dan sandal berkualitas tinggi untuk memenuhi kebutuhan gaya hidup modern masyarakat Indonesia.</p>
+                            </div>
+                            <div class="about-card">
+                                <h3>Misi</h3>
+                                <p>Menghadirkan produk sepatu dan sandal dengan kualitas terbaik, harga terjangkau, dan pelayanan prima untuk kepuasan pelanggan yang maksimal.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=600" alt="About Us">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Hubungi Kami</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>Chat Langsung</p>
+                        <a href="https://wa.me/6285808437771" class="contact-link">Chat Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Style_Modern</h3>
+                    <p>Toko sepatu dan sandal terpercaya dengan koleksi terbaik untuk gaya hidup modern Anda.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-phone"></i> +62 858-0843-7771</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Desa Kademangan, Kecamatan Mojoagung, Kabupaten Jombang, Provinsi Jawa Timur</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Style_Modern. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Detail Produk</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-product">
+                    <img id="modal-image" src="" alt="">
+                    <div class="modal-info">
+                        <h4 id="modal-name"></h4>
+                        <p class="modal-price" id="modal-price"></p>
+                        <p id="modal-description"></p>
+                        <div class="modal-features">
+                            <h5>Fitur Produk:</h5>
+                            <ul id="modal-features-list"></ul>
+                        </div>
+                        <button class="btn-whatsapp" id="modal-order-btn">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Form Pemesanan</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="checkout-form">
+                    <div class="selected-product">
+                        <img id="checkout-image" src="" alt="">
+                        <div>
+                            <h4 id="checkout-product-name"></h4>
+                            <p id="checkout-product-price"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-name">Nama Lengkap *</label>
+                        <input type="text" id="customer-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-phone">Nomor Telepon *</label>
+                        <input type="tel" id="customer-phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="customer-address">Alamat Lengkap *</label>
+                        <textarea id="customer-address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="shipping-service">Jasa Pengiriman *</label>
+                        <select id="shipping-service" required>
+                            <option value="">Pilih Jasa Pengiriman</option>
+                            <option value="JNE">JNE</option>
+                            <option value="J&T">J&T</option>
+                            <option value="SiCepat">SiCepat</option>
+                            <option value="POS Indonesia">POS Indonesia</option>
+                            <option value="Ninja Express">Ninja Express</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="payment-method">Metode Pembayaran *</label>
+                        <select id="payment-method" required>
+                            <option value="">Pilih Metode Pembayaran</option>
+                            <option value="Transfer Bank">Transfer Bank</option>
+                            <option value="COD">COD (Cash on Delivery)</option>
+                            <option value="Dana">Dana</option>
+                            <option value="OVO">OVO</option>
+                            <option value="GoPay">GoPay</option>
+                            <option value="ShopeePay">ShopeePay</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <i class="fab fa-whatsapp"></i>
+                        Kirim Pesanan via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
