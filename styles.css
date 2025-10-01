@@ -237,6 +237,9 @@ body {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
     transition: all 0.3s ease;
     border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .product-card:hover {
@@ -248,6 +251,7 @@ body {
     position: relative;
     height: 250px;
     overflow: hidden;
+    flex-shrink: 0;
 }
 
 .product-image img {
@@ -263,6 +267,9 @@ body {
 
 .product-info {
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .product-name {
@@ -282,6 +289,7 @@ body {
 .product-actions {
     display: flex;
     gap: 0.75rem;
+    margin-top: auto;
 }
 
 .btn-detail {
@@ -581,7 +589,10 @@ body {
 .modal-price {
     font-size: 1.8rem;
     font-weight: 700;
-    color: #d97706;
+    background: linear-gradient(45deg, #d97706, #f59e0b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     margin-bottom: 1rem;
 }
 
